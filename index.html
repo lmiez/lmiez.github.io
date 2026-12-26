@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>lmiez | Portfolio</title>
+<style>
+  :root { color-scheme: dark; --bg: #000; --text: #e4e4e4; --line: #4a4a4a; }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font: 15px/1.55 "Segoe UI", system-ui, sans-serif;
+  }
+  .wrap { max-width: 1276px; margin: auto; padding: 0 20px; }
+  header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+           gap: 8px; padding-top: 24px; padding-bottom: 20px; border-bottom: 1px solid var(--line); }
+  h1 { font-size: 26px; }
+  h2 { font-size: 17px; margin-bottom: 14px; }
+  h3 { font-size: 15px; }
+  a { color: inherit; text-underline-offset: 3px; }
+  summary { cursor: pointer; font-weight: 700; margin-top: 24px; }
+  details p { margin-top: 8px; }
+  main { display: grid; grid-template-columns: 1fr 1.15fr; gap: 32px; padding-top: 32px; padding-bottom: 40px; }
+  .code { font: 13px/1.7 Consolas, monospace; border-left: 2px solid #777; padding-left: 12px; margin-bottom: 28px; }
+  ul { list-style: none; padding: 0; border: 1px solid var(--line); border-radius: 4px; }
+  li { padding: 16px; border-bottom: 1px solid var(--line); }
+  li:last-child { border-bottom: 0; }
+  .button { display: inline-block; border: 1px solid var(--line); border-radius: 4px; padding: 7px 14px; text-decoration: none; }
+  .button:hover { background: #1c1c1c; }
+  footer { border-top: 1px solid var(--line); padding-top: 28px; padding-bottom: 32px; font-size: 13px; }
+  @media (max-width: 760px) { main { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <h1>lmiez</h1>
+  <span>9 projects</span>
+</header>
+
+<div class="wrap">
+  <details>
+    <summary>About me</summary>
+    <p>I design flight controllers and small hardware projects, from schematic to firmware.</p>
+  </details>
+</div>
+
+<main class="wrap">
+  <section>
+    <h2>Tools I use</h2>
+    <div class="code">KiCad<br>Fusion 360<br>Betaflight<br>QMK, KMK and CircuitPython</div>
+    <h2>Contact</h2>
+    <a class="button" href="https://github.com/lmiez">Find me on GitHub</a>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <!-- To add a project, copy one <li>...</li> block and update the count at the top -->
+    <ul>
+      <li>
+        <h3><a href="https://github.com/lmiez/yecnodF435">yecnodF435</a></h3>
+        <p>Quadcopter flight controller built around the AT32F435, with analog and digital video connections.</p>
+      </li>
+      <li>
+        <h3><a href="https://github.com/lmiez/yecnodF405">yecnodF405</a></h3>
+        <p>Open-source STM32F405 flight controller running Betaflight.</p>
+      </li>
+      <li>
+        <h3><a href="https://github.com/lmiez/clitoconfig">CLI to config.h</a></h3>
+        <p>Browser tool that drafts a Betaflight config.h from a CLI export.</p>
+      </li>
+      <li>
+        <h3><a href="https://github.com/lmiez/yec60-">yec60%</a></h3>
+        <p>60% hot-swap keyboard with an RP2040 and QMK firmware.</p>
+      </li>
+      <li>
+        <h3><a href="https://github.com/lmiez/CADPad">CADPad</a></h3>
+        <p>12-key macropad with a rotary encoder and OLED screen, for Fusion shortcuts.</p>
+      </li>
+      <li>
+        <h3><a href="https://github.com/lmiez/AGS10-VOC-Monitor">AGS10 VOC monitor</a></h3>
+        <p>Battery-powered indoor air quality monitor with an e-ink screen.</p>
+      </li>
+      <li>
+        <h3><a href="https://github.com/lmiez/OpenLED">OpenLED</a></h3>
+        <p>Open-source WS2812 LED strips in three variants.</p>
+      </li>
+      <li>
+        <h3><a href="https://github.com/lmiez/RP2040-Devboard">RP2040 devboard</a></h3>
+        <p>Basic RP2040 development board with 2.54 mm headers.</p>
+      </li>
+      <li>
+        <h3><a href="https://github.com/lmiez/555-Project">555 blinky</a></h3>
+        <p>LED board where a 555 timer clocks a decade counter.</p>
+      </li>
+    </ul>
+  </section>
+</main>
+
+<footer class="wrap">lmiez, personal projects.</footer>
+
+</body>
+</html>
