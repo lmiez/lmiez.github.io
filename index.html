@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>lmiez | Portfolio</title>
+<title>limiez | Portfolio</title>
 <style>
   :root { color-scheme: dark; --bg: #000; --text: #e4e4e4; --line: #4a4a4a; }
   * { box-sizing: border-box; margin: 0; }
@@ -35,20 +35,37 @@
   .button:hover { background: #1c1c1c; }
   footer { border-top: 1px solid var(--line); padding-top: 1.75rem; padding-bottom: 2rem; font-size: 0.8125rem; }
   @media (max-width: 760px) { main { grid-template-columns: 1fr; } }
+
+  /* extra polish: change --accent to pick another color */
+  :root { --accent: #ffb52e; --card: #0e0e10; --line: #2c2c31; }
+  body { background: radial-gradient(60rem 30rem at 50% -10rem, #2b1f08, transparent) no-repeat var(--bg); }
+  header { padding-top: 3rem; padding-bottom: 1.5rem; }
+  h1 { font-size: 3rem; line-height: 1.1; letter-spacing: -0.02em; }
+  h1::after { content: ""; display: block; width: 3rem; height: 0.25rem; margin-top: 0.5rem; background: var(--accent); border-radius: 1rem; }
+  .intro { margin-top: 1.5rem; font-size: 1.15rem; color: #bdbdc4; }
+  main { grid-template-columns: 1fr 3fr; }
+  h2 { color: var(--accent); }
+  .code { border-color: var(--accent); }
+  ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 1rem; border: 0; }
+  li, li:last-child { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 0.75rem; padding: 1.25rem; transition: border-color .2s, transform .2s; }
+  li:hover, li:focus-within { border-color: var(--accent); transform: translateY(-3px); }
+  li h3 { font-size: 1.05rem; margin-bottom: 0.35rem; }
+  li a { text-decoration: none; }
+  li a::after { content: ""; position: absolute; inset: 0; }  /* whole card is clickable */
+  li p { color: #a9a9b2; }
+  .button:hover { border-color: var(--accent); }
+  @media (max-width: 760px) { main { grid-template-columns: 1fr; } }
+  @media (prefers-reduced-motion: reduce) { li { transition: none; } li:hover { transform: none; } }
 </style>
 </head>
 <body>
 
 <header class="wrap">
-  <h1>lmiez</h1>
-  <span>9 projects</span>
+  <h1>limiez</h1>
 </header>
 
 <div class="wrap">
-  <details>
-    <summary>About me</summary>
-    <p> 16 year old hardware designer based in Romania.</p>
-  </details>
+  <p class="intro">I’m a 16 year old hardware designer based in Romania. I design PCBs in KiCad, from flight controllers for quadcopters to keyboards, macropads, LED strips and an air quality monitor. I use Fusion 360 for CAD.</p>
 </div>
 
 <main class="wrap">
@@ -57,11 +74,12 @@
     <div class="code">KiCad<br>Fusion 360<br>Betaflight<br>QMK, KMK and CircuitPython</div>
     <h2>Contact</h2>
     <a class="button" href="https://github.com/lmiez">Find me on GitHub</a>
+    <p style="margin-top: 0.875rem">Email: <a href="mailto:limzteq@gmail.com">limzteq@gmail.com</a></p>
   </section>
 
   <section>
     <h2>Projects</h2>
-    <!-- To add a project, copy one <li>...</li> block and update the count at the top -->
+    <!-- To add a project, copy one <li>...</li> block -->
     <ul>
       <li>
         <h3><a href="https://github.com/lmiez/yecnodF435">yecnodF435</a></h3>
@@ -103,7 +121,6 @@
   </section>
 </main>
 
-<footer class="wrap">lmiez, personal projects.</footer>
 
 </body>
 </html>
